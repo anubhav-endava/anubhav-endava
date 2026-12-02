@@ -1,4 +1,4 @@
-# 🚀 Claude Code for DevOps — Less Toil, Faster Delivery
+# 🚀 Claude Code for DevOps — Less Toil, Efficient Traiges, Faster Delivery
 
 > **Role:** DevOps Engineer  |  **Toolkit:** 2 custom skills · 5 plugins · 1 MCP connector · 1 token-usage hook
 
